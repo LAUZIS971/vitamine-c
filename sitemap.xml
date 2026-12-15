@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.vitaminec-prod.com/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.vitaminec-prod.com/studio.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.vitaminec-prod.com/productions.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.vitaminec-prod.com/contact.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://www.vitaminec-prod.com/mentions-legales.html</loc><lastmod>2026-12-07</lastmod><priority>0.2</priority></url>
-  <url><loc>https://www.vitaminec-prod.com/confidentialite.html</loc><lastmod>2026-12-07</lastmod><priority>0.2</priority></url>
+  <url><loc>https://www.vitaminec-prod.com/pages/studio.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.vitaminec-prod.com/pages/productions.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.vitaminec-prod.com/pages/contact.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.vitaminec-prod.com/pages/mentions-legales.html</loc><lastmod>2026-12-07</lastmod><priority>0.2</priority></url>
+  <url><loc>https://www.vitaminec-prod.com/pages/confidentialite.html</loc><lastmod>2026-12-07</lastmod><priority>0.2</priority></url>
 </urlset>

@@ -204,7 +204,7 @@
   }
 
   /* ---------- Aperçu d'affiche au survol d'un titre ----------
-     Pour qu'une affiche s'ouvre au survol, ajouter au lien du film : data-image="assets/img/films/nom-du-film.jpg"
+     Pour qu'une affiche s'ouvre au survol, ajouter au lien du film : data-image="images/films/nom-du-film.jpg"
      Sans image, rien n'est créé. */
   $$(".liste-films").forEach(function (liste) {
     var titres = $$("a[data-image]", liste);
